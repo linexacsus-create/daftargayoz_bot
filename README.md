@@ -1,0 +1,2 @@
+# daftargayoz_bot
+w
